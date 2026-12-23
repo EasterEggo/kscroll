@@ -1,0 +1,20 @@
+{
+  "KPackageStructure": "KWin/Effect",
+  "KPlugin": {
+    "Id": "scrolltile-motion",
+    "Name": "ScrollTile Motion",
+    "Description": "Animates windows moved or resized by ScrollTile so the strip glides instead of jumping",
+    "Version": "0.1.0",
+    "License": "MIT",
+    "Icon": "preferences-system-windows-effect-maximize",
+    "Category": "Appearance",
+    "EnabledByDefault": true,
+    "Authors": [
+      {
+        "Name": "ScrollTile contributors"
+      }
+    ]
+  },
+  "X-KDE-Ordering": 60,
+  "X-Plasma-API": "javascript"
+}

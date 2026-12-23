@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KWin::ScrollTileConfigForm</class>
+ <widget class="QWidget" name="KWin::ScrollTileConfigForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>540</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QGroupBox" name="groupSpacing">
+     <property name="title">
+      <string>Spacing</string>
+     </property>
+     <layout class="QFormLayout" name="formSpacing">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelInnerGap">
+        <property name="text">
+         <string>Between windows:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QSpinBox" name="kcfg_innerGap">
+        <property name="suffix">
+         <string> px</string>
+        </property>
+        <property name="maximum">
+         <number>200</number>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelOuterGap">
+        <property name="text">
+         <string>Around the screen edges:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QSpinBox" name="kcfg_outerGap">
+        <property name="suffix">
+         <string> px</string>
+        </property>
+        <property name="maximum">
+         <number>200</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupWidths">
+     <property name="title">
+      <string>Widths</string>
+     </property>
+     <layout class="QFormLayout" name="formWidths">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelDefaultWidth">
+        <property name="text">
+         <string>New windows open at:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QSpinBox" name="kcfg_defaultWidthPercent">
+        <property name="suffix">
+         <string> % of the work area</string>
+        </property>
+        <property name="minimum">
+         <number>10</number>
+        </property>
+        <property name="maximum">
+         <number>100</number>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelWidthPresets">
+        <property name="text">
+         <string>Width shortcuts step through:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="kcfg_widthPresets">
+        <property name="placeholderText">
+         <string>25, 33.33, 50, 66.67, 75, 100</string>
+        </property>
+        <property name="toolTip">
+         <string>Percent of the work area, comma-separated. 100 fills the work area.</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelMinWidth">
+        <property name="text">
+         <string>Minimum column width:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QSpinBox" name="kcfg_minColumnWidth">
+        <property name="suffix">
+         <string> px</string>
+        </property>
+        <property name="minimum">
+         <number>80</number>
+        </property>
+        <property name="maximum">
+         <number>4000</number>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="labelMaxWidth">
+        <property name="text">
+         <string>Maximum column width:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QSpinBox" name="kcfg_maxColumnWidthPercent">
+        <property name="suffix">
+         <string> % of the work area</string>
+        </property>
+        <property name="minimum">
+         <number>50</number>
+        </property>
+        <property name="maximum">
+         <number>300</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupBehavior">
+     <property name="title">
+      <string>Behaviour</string>
+     </property>
+     <layout class="QVBoxLayout" name="layoutBehavior">
+      <item>
+       <widget class="QCheckBox" name="kcfg_focusOnNewWindow">
+        <property name="text">
+         <string>Focus and scroll to newly opened windows</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelExcluded">
+        <property name="text">
+         <string>Window classes that always stay floating (comma-separated, e.g. org.kde.dolphin, vlc):</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="kcfg_excludedClasses">
+        <property name="placeholderText">
+         <string>org.kde.dolphin, vlc</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="kcfg_debug">
+        <property name="text">
+         <string>Log layout decisions to the KWin journal (for troubleshooting)</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupShortcuts">
+     <property name="title">
+      <string>Shortcuts</string>
+     </property>
+     <layout class="QVBoxLayout" name="layoutShortcuts">
+      <item>
+       <widget class="QLabel" name="labelShortcuts">
+        <property name="textFormat">
+         <enum>Qt::RichText</enum>
+        </property>
+        <property name="text">
+         <string>&lt;table cellspacing=&quot;0&quot; cellpadding=&quot;3&quot;&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta + Left / Right&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Focus column left / right&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta + Up / Down&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Focus window up / down in a column&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt Home / End&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Focus first / last column&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt+Shift H / L&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Move column left / right&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt+Shift K / J&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Move window up / down in a column&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt , / .&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Consume into the left / right column, or expel from a stack&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt R&lt;/b&gt; / &lt;b&gt;Meta+Alt+Shift R&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Next / previous width preset&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+F&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Maximize / restore the focused column&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt T&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Float / tile the window&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Alt 0&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Reset all column widths on this workspace&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta + 1 … 9&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Switch to workspace 1–9&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Meta+Shift + 1 … 9&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Send the focused window to workspace 1–9&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelShortcutsNote">
+        <property name="text">
+         <string>Change shortcuts in System Settings → Shortcuts → KWin, under “ScrollTile”. Mouse users can also drag a window's title bar to move its column, drag its edges to resize, and click to focus.</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

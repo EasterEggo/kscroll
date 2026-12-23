@@ -1,0 +1,5 @@
+node_modules/
+package/scrolltile/contents/code/main.js
+effect/scrolltile-motion/contents/code/main.js
+*.kwinscript
+.DS_Store

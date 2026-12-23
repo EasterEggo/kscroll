@@ -1,0 +1,22 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Id": "scrolltile",
+    "Name": "ScrollTile",
+    "Description": "niri-inspired scrollable tiling: windows live in columns on an endless horizontal strip",
+    "Version": "0.1.0",
+    "License": "MIT",
+    "Icon": "preferences-system-windows",
+    "Authors": [
+      {
+        "Name": "ScrollTile contributors"
+      }
+    ],
+    "Category": "Window Management",
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+  "X-KDE-PluginKeyword": "scrolltile"
+}

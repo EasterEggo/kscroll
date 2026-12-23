@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="innerGap" type="Int">
+            <default>16</default>
+            <min>0</min>
+            <max>200</max>
+        </entry>
+        <entry name="outerGap" type="Int">
+            <default>16</default>
+            <min>0</min>
+            <max>200</max>
+        </entry>
+        <entry name="defaultWidthPercent" type="Int">
+            <default>50</default>
+            <min>10</min>
+            <max>100</max>
+        </entry>
+        <entry name="minColumnWidth" type="Int">
+            <default>240</default>
+            <min>80</min>
+            <max>4000</max>
+        </entry>
+        <entry name="maxColumnWidthPercent" type="Int">
+            <default>150</default>
+            <min>50</min>
+            <max>300</max>
+        </entry>
+        <entry name="widthPresets" type="String">
+            <default>25,33.33,50,66.67,75,100</default>
+        </entry>
+        <entry name="focusOnNewWindow" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="excludedClasses" type="String">
+            <default></default>
+        </entry>
+        <entry name="debug" type="Bool">
+            <default>false</default>
+        </entry>
+    </group>
+</kcfg>
